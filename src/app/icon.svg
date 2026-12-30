@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#E7E6F0" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#7757E8" stroke-width="2" stroke-opacity="0.55" />
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#171721" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" letter-spacing="-1">SW</text>
+</svg>
